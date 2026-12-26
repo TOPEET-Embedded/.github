@@ -12,5 +12,6 @@ TOPEET designs industrial single-board computers, systems on modules and develop
 | --- | --- | --- |
 | Compare boards and modules | [Hardware catalog](https://github.com/TOPEET-Embedded/topeet-hardware-specs) | Filter CSV or JSON by processor, form factor and USD price. |
 | Find resources for my board | [Documentation index](https://github.com/TOPEET-Embedded/topeet-embedded-docs) | Match the platform and connector type to your board revision. |
+| Learn Linux driver development | [Embedded Linux Tutorials](https://github.com/TOPEET-Embedded/Embedded-Linux-Tutorials) | Follow the official tutorials and companion exercises. |
 
 For board-specific help, include your model, PCB revision, operating system and kernel version. Remove credentials and private identifiers from logs before sharing.
